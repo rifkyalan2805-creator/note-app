@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do List App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <div class="profile">
+      <h2 id="profileName">Nama Pengguna</h2>
+      <p id="profileRole">Jabatan</p>
+      <button id="editProfileBtn">Ubah Profil</button>
+    </div>
+    <div class="time" id="time"></div>
+  </header>
+
+  <main>
+    <section class="input-section">
+      <textarea id="taskInput" placeholder="Tulis tugas di sini..."></textarea>
+      <select id="priority">
+        <option value="Low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+      </select>
+      <input type="date" id="dueDate" />
+      <button id="addTaskBtn">Tambah</button>
+    </section>
+
+    <section class="task-section">
+      <div class="tasks">
+        <h3>To-Do</h3>
+        <table id="todoTable">
+          <thead>
+            <tr>
+              <th>Done</th>
+              <th>Tugas</th>
+              <th>Prioritas</th>
+              <th>Dibuat</th>
+              <th>Jatuh Tempo</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <button id="clearTodo">Hapus Semua To-Do</button>
+      </div>
+
+      <div class="tasks">
+        <h3>Done</h3>
+        <table id="doneTable">
+          <thead>
+            <tr>
+              <th>Tugas</th>
+              <th>Prioritas</th>
+              <th>Dibuat</th>
+              <th>Selesai</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <button id="clearDone">Hapus Semua Done</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
